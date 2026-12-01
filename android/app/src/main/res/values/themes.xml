@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window chrome matches the web app background (#05090D). The in-app theme
+         itself is set in Compose (see Theme.kt). -->
+    <style name="Theme.DuramaxCommand" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#05090D</item>
+        <item name="android:colorPrimary">#10D8EB</item>
+        <item name="android:colorPrimaryDark">#05090D</item>
+        <item name="android:colorAccent">#10D8EB</item>
+        <item name="android:textColorPrimary">#EFF7FA</item>
+        <item name="android:navigationBarColor">#080E14</item>
+        <item name="android:statusBarColor">#05090D</item>
+    </style>
+</resources>
