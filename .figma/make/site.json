@@ -1,10 +1,1 @@
-{
-  "description": "Monitor engine and Allison transmission data, read diagnostic codes, and track vehicle performance with an OBD2 app tailored for 2008-generation 6.6L Duramax diesel trucks.",
-  "robots": {
-    "index": false
-  },
-  "accessibility": {
-    "addBypassLinks": false,
-    "ignoreReducedMotion": false
-  }
-}
+{"accessibility":{"addBypassLinks":false,"ignoreReducedMotion":false},"customScripts":{"headEnd":"<link rel=\"canonical\" href=\"https://flitrx.github.io/lobdrmx/\" />\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"SoftwareApplication\",\n  \"name\": \"Duramax Command\",\n  \"applicationCategory\": \"UtilitiesApplication\",\n  \"operatingSystem\": \"Android 8.0+\",\n  \"softwareVersion\": \"1.0.0\",\n  \"description\": \"Free OBD2 scanner for 2006–2010 GM 6.6L LMM Duramax diesel trucks: live engine and Allison transmission data, DPF soot, boost, rail pressure, read and clear DTCs over Bluetooth or WiFi ELM327.\",\n  \"offers\": { \"@type\": \"Offer\", \"price\": 0, \"priceCurrency\": \"USD\" },\n  \"downloadUrl\": \"https://github.com/flitrx/lobdrmx/raw/main/android/releases/duramax-command-v1.0.0-debug.apk\",\n  \"featureList\": \"Live engine and Allison transmission data (18 PIDs); DPF soot and boost monitoring; read and clear DTCs (Modes 03/04); ELM327 over Bluetooth and WiFi\",\n  \"fileSize\": \"22.81 MB\",\n  \"fileFormat\": \"application/vnd.android.package-archive\"\n}\n</script>"},"description":"Free Android OBD2 scanner for 2006–2010 GM 6.6L LMM Duramax diesel trucks: live engine and Allison transmission data, DPF soot, boost, rail pressure, read and clear DTCs over Bluetooth or WiFi ELM327. Free APK download.","openGraph":{"image":"https://flitrx.github.io/lobdrmx/og-image.png"},"robots":{"index":true},"title":"Duramax Command — Free LMM Duramax OBD2 Scanner for Android"}
