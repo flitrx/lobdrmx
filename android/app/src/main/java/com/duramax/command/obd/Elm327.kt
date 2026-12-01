@@ -101,7 +101,7 @@ class WifiTransport(
         val s = socket ?: throw IOException("Not connected")
         val out = s.getOutputStream()
         val input = s.getInputStream()
-        out.write((command + "\r").toByteArray(CharSets.US_ASCII))
+        out.write((command + "\r").toByteArray(Charsets.US_ASCII))
         out.flush()
         return readUntilPrompt(input)
     }

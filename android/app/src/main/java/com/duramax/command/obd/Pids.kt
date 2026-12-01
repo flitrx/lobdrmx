@@ -198,7 +198,10 @@ fun decodeDtc(bytes: ByteArray, offset: Int): Dtc {
     val d2 = b0 and 0xF
     val d3 = (b1 shr 4) and 0xF
     val d4 = b1 and 0xF
-    val code = "$prefix$d1$d2$d3$d4"
+    // Each digit is one hex nibble: format as hex, not decimal, so a nibble
+    // of 10-15 renders as A-F (e.g. 0x042E -> "P042E", not "P04214").
+    val code = ("$prefix${d1.toString(16)}${d2.toString(16)}" +
+        "${d3.toString(16)}${d4.toString(16)}").uppercase()
     return Dtc(code, dtcDescription(code))
 }
 
