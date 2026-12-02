@@ -17,6 +17,7 @@
     <uses-feature android:name="android.hardware.wifi" android:required="false" />
 
     <application
+        android:name=".DuramaxApp"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="Duramax Command"
