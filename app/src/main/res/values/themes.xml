@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DuramaxCommand" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#05090D</item>
+        <item name="android:colorPrimary">#10D8EB</item>
+        <item name="android:colorPrimaryDark">#05090D</item>
+        <item name="android:colorAccent">#10D8EB</item>
+        <item name="android:textColorPrimary">#EFF7FA</item>
+    </style>
+</resources>

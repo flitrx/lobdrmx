@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Duramax Command</string>
+    <string name="brand_title">DURAMAX</string>
+    <string name="brand_subtitle">COMMAND</string>
+    <string name="vehicle_model">2008 LMM</string>
+    <string name="vehicle_engine">6.6L Duramax</string>
+    <string name="vehicle_trans">Allison 1000</string>
+    <string name="eyebrow_live_monitor">LIVE VEHICLE MONITOR</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transmission">Transmission</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_all_data">All data</string>
+    <string name="nav_recordings">Sessions &amp; Reports</string>
+    <string name="nav_connect">Connect</string>
+    <string name="banner_demo">DEMO — SIMULATED DATA, NOT LIVE FROM YOUR TRUCK</string>
+    <string name="banner_offline">Adapter disconnected — live values are frozen.</string>
+    <string name="action_reconnect">RECONNECT</string>
+    <string name="action_connect_adapter">CONNECT ADAPTER</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_disconnect">DISCONNECT</string>
+    <string name="status_sample_rate">SAMPLE RATE</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="diag_clear_title">Clear diagnostic codes?</string>
+    <string name="diag_clear_message">This sends Mode 04 to the truck and clears stored codes. It also resets the emissions readiness monitors.</string>
+    <string name="diag_clear_confirm">CLEAR CODES</string>
+    <string name="diag_cancel">Cancel</string>
+</resources>

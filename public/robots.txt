@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://flitrx.github.io/lobdrmx/sitemap.xml

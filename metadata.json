@@ -1,0 +1,6 @@
+{
+  "name": "Duramax Command",
+  "description": "OBD-II diagnostic scanner and live vehicle monitor for 2006–2010 6.6L LMM Duramax and Allison 1000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
